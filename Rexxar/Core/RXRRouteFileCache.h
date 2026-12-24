@@ -99,14 +99,14 @@ typedef NS_ENUM(NSInteger, RXRRouteFileStoreResult) {
  * 获取远程 url 对于的本地 url。先在缓存文件夹中寻找，再在资源文件夹中寻找。如果在缓存文件和资源文件中都找不到对应的本地文件，返回 nil。
  *
  * Get the local url for remote url. Search the local file first from cache file, then from resource file. 
- * If it dose not exist in cache file and resource file, return nil.
+ * If it does not exist in cache file and resource file, return nil.
  */
 - (nullable NSURL *)routeFileURLForRemoteURL:(NSURL *)url;
 
 /**
  * 清理缓存。
  *
- * Clean Cache。
+ * Clean Cache.
  */
 - (void)cleanCache;
 

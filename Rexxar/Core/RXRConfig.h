@@ -70,7 +70,7 @@ RXRRequestInterceptor处理请求完成时的回调
  * 设置 rxrProtocolScheme。
  *
  * @discussion Rexxar-Container 实现了一些供 Web 调用的功能。Web 调用这些功能的方式是发出一个特定的请求。
- * `rxrProtocolHost` 是对这些特定请求的 scheme 的商定。如不设置，缺省为 douban。
+ * `rxrProtocolScheme` 是对这些特定请求的 scheme 的商定。如不设置，缺省为 douban。
  */
 + (void)setRXRProtocolScheme:(NSString *)scheme;
 
@@ -78,7 +78,7 @@ RXRRequestInterceptor处理请求完成时的回调
  * 读取 rxrProtocolScheme。
  *
  * @discussion Rexxar-Container 实现了一些供 Web 调用的功能。Web 调用这些功能的方式是发出一个特定的请求。
- * `rxrProtocolHost` 是对这些特定请求的 scheme 的商定。如不设置，缺省为 douban。
+ * `rxrProtocolScheme` 是对这些特定请求的 scheme 的商定。如不设置，缺省为 douban。
  */
 + (NSString *)rxrProtocolScheme;
 
