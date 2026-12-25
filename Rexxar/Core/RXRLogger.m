@@ -45,7 +45,7 @@ static NSString *descriptionFromLogType(RXRLogType type)
       return @"webview_load_not_200";
 
     default:
-      return @"Unknow rexxar error";
+      return @"Unknown rexxar error";
   }
 }
 

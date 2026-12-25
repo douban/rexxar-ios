@@ -34,7 +34,7 @@ typedef enum : NSUInteger {
 } RXRLogType;
 
 /**
- 可在 `RXRConfig` 中设置，`Rexar` 不提供默认实现。如果设置了 `RXRLogger`，将会提供 `RXRLogType` 中所包含类型的记录。
+ 可在 `RXRConfig` 中设置，`Rexxar` 不提供默认实现。如果设置了 `RXRLogger`，将会提供 `RXRLogType` 中所包含类型的记录。
  */
 @protocol RXRLogger <NSObject>
 
